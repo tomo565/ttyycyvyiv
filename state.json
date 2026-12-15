@@ -135,53 +135,8 @@
         "19": true
       }
     },
-    "東生涯学習センター_2027-02-27_evening": {
-      "found_at": 1797268784,
-      "burst_count": 10,
-      "reminders_sent": {
-        "12": false,
-        "15": false,
-        "19": false
-      }
-    },
-    "中生涯学習センター_2027-02-20_afternoon": {
-      "found_at": 1797268784,
-      "burst_count": 10,
-      "reminders_sent": {
-        "12": false,
-        "15": false,
-        "19": false
-      }
-    },
-    "昭和生涯学習センター_2027-02-13_morning": {
-      "found_at": 1797268784,
-      "burst_count": 10,
-      "reminders_sent": {
-        "12": false,
-        "15": false,
-        "19": false
-      }
-    },
-    "昭和生涯学習センター_2027-02-14_afternoon": {
-      "found_at": 1797268784,
-      "burst_count": 10,
-      "reminders_sent": {
-        "12": false,
-        "15": false,
-        "19": false
-      }
-    },
-    "名東生涯学習センター_2027-02-06_morning": {
-      "found_at": 1797268784,
-      "burst_count": 10,
-      "reminders_sent": {
-        "12": false,
-        "15": false,
-        "19": false
-      }
-    },
-    "名東生涯学習センター_2027-02-07_afternoon": {
-      "found_at": 1797268784,
+    "昭和生涯学習センター_2027-02-07_afternoon": {
+      "found_at": 1797353130,
       "burst_count": 10,
       "reminders_sent": {
         "12": false,
@@ -1114,6 +1069,10 @@
     {
       "timestamp": "2026/12/15 02:19:44",
       "message": "🎉 【新規空き発見！】 **名東生涯学習センター** の **2027-02-07** の **午後** に空きが出ました！"
+    },
+    {
+      "timestamp": "2026/12/16 01:45:30",
+      "message": "🎉 【新規空き発見！】 **昭和生涯学習センター** の **2027-02-07** の **午後** に空きが出ました！"
     }
   ]
 }
